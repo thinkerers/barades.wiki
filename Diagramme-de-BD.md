@@ -4,26 +4,26 @@ https://dbdiagram.io/e/6782723d6b7fa355c393418a/678b8ca46b7fa355c34870e7
 erDiagram
     USERS {
         int user_id PK
-        varchar username UNIQUE NOT NULL
-        varchar email UNIQUE NOT NULL
-        varchar password NOT NULL
+        varchar username UNIQUE
+        varchar email UNIQUE
+        varchar password
         skill_level skill_level
         json preferences
-        datetime created_at DEFAULT "now()"
-        datetime updated_at DEFAULT "now()"
+        datetime created_at
+        datetime updated_at
     }
 
     EVENTS {
         int event_id PK
-        varchar title NOT NULL
+        varchar title
         text description
-        datetime date NOT NULL
+        datetime date
         varchar recurrence_rule
         datetime recurrence_end_date
         int location_id FK
         int host_id FK
-        datetime created_at DEFAULT "now()"
-        datetime updated_at DEFAULT "now()"
+        datetime created_at
+        datetime updated_at
     }
 
     EVENT_AVAILABILITY {
@@ -35,68 +35,68 @@ erDiagram
 
     LOCATIONS {
         int location_id PK
-        varchar name NOT NULL
-        varchar address NOT NULL
+        varchar name
+        varchar address
         decimal latitude
         decimal longitude
         location_type type
-        float rating DEFAULT "0.0"
+        float rating
         json amenities
         int capacity
         json opening_hours
         varchar website_url
-        datetime created_at DEFAULT "now()"
-        datetime updated_at DEFAULT "now()"
+        datetime created_at
+        datetime updated_at
     }
 
     LOCATION_IMAGES {
         int image_id PK
         int location_id FK
-        varchar image_url NOT NULL
-        datetime created_at DEFAULT "now()"
+        varchar image_url
+        datetime created_at
     }
 
     GROUPS {
         int group_id PK
-        varchar name NOT NULL
+        varchar name
         text description
         int creator_id FK
-        datetime created_at DEFAULT "now()"
-        datetime updated_at DEFAULT "now()"
+        datetime created_at
+        datetime updated_at
     }
 
     GROUP_MEMBERS {
         int group_id FK
         int user_id FK
-        boolean is_admin DEFAULT "false"
-        datetime joined_at DEFAULT "now()"
+        boolean is_admin
+        datetime joined_at
         PRIMARY KEY(group_id, user_id)
     }
 
     CHARACTERS {
         int character_id PK
-        varchar name NOT NULL
+        varchar name
         int user_id FK
-        varchar game_type NOT NULL
+        varchar game_type
         json stats
-        datetime created_at DEFAULT "now()"
-        datetime updated_at DEFAULT "now()"
+        datetime created_at
+        datetime updated_at
     }
 
     EVENT_PARTICIPANTS {
         int event_id FK
         int user_id FK
-        datetime joined_at DEFAULT "now()"
+        datetime joined_at
         UNIQUE(event_id, user_id)
     }
 
     AFFILIATE_LINKS {
         int link_id PK
-        varchar url NOT NULL
+        varchar url
         text description
-        int click_count DEFAULT "0"
-        datetime created_at DEFAULT "now()"
-        datetime updated_at DEFAULT "now()"
+        int click_count
+        datetime created_at
+        datetime updated_at
     }
 
     AFFILIATE_PURCHASES {
@@ -105,17 +105,17 @@ erDiagram
         int user_id FK
         decimal purchase_amount
         decimal commission_earned
-        datetime purchase_date NOT NULL
+        datetime purchase_date
     }
 
     RATINGS {
         int user_id FK
         int location_id FK
         int event_id FK
-        int score NOT NULL
+        int score
         text comment
-        datetime created_at DEFAULT "now()"
-        datetime updated_at DEFAULT "now()"
+        datetime created_at
+        datetime updated_at
         PRIMARY KEY(user_id, location_id, event_id)
     }
 
@@ -123,27 +123,8 @@ erDiagram
         int message_id PK
         int group_id FK
         int user_id FK
-        text content NOT NULL
-        datetime created_at DEFAULT "now()"
-    }
-
-    SKILL_LEVEL {
-        varchar Beginner
-        varchar Intermediate
-        varchar Expert
-    }
-
-    LOCATION_TYPE {
-        varchar Bar
-        varchar Salle_de_jeux
-        varchar Privé
-    }
-
-    CATALOG_ITEM_CATEGORY {
-        varchar Game
-        varchar Drink
-        varchar Food
-        varchar Other
+        text content
+        datetime created_at
     }
 
     USERS ||--o{ EVENTS: "hosts"
