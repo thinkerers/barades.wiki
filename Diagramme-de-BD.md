@@ -4,8 +4,8 @@ https://dbdiagram.io/e/6782723d6b7fa355c393418a/678b8ca46b7fa355c34870e7
 erDiagram
     USERS {
         int user_id PK
-        varchar username UNIQUE
-        varchar email UNIQUE
+        varchar username
+        varchar email
         varchar password
         skill_level skill_level
         json preferences
@@ -30,7 +30,6 @@ erDiagram
         int event_id FK
         int user_id FK
         json available_dates
-        PRIMARY KEY(event_id, user_id)
     }
 
     LOCATIONS {
@@ -70,7 +69,6 @@ erDiagram
         int user_id FK
         boolean is_admin
         datetime joined_at
-        PRIMARY KEY(group_id, user_id)
     }
 
     CHARACTERS {
@@ -87,7 +85,6 @@ erDiagram
         int event_id FK
         int user_id FK
         datetime joined_at
-        UNIQUE(event_id, user_id)
     }
 
     AFFILIATE_LINKS {
@@ -116,7 +113,6 @@ erDiagram
         text comment
         datetime created_at
         datetime updated_at
-        PRIMARY KEY(user_id, location_id, event_id)
     }
 
     MESSAGES {
