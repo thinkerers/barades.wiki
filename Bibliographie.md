@@ -1,3 +1,5 @@
+## Typographie design
+
 * The Elements of Typographic Style - by Robert Bringhurst
 * The Complete Manual of Typography - by James Felici
 * Thinking with Type - by Ellen Lupton
