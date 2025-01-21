@@ -8,7 +8,7 @@
 * The Anatomy of Type - by Stephen Coles
 * Type Matters! - by Jim Williams
 
-### Articles
+### Sites
 
 * https://www.reddit.com/r/typography/wiki
 * http://www.insideparagraphs.com
@@ -16,7 +16,27 @@
 * https://typographyhandbook.com
 * https://fonts.google.com/knowledge
 * https://eyelearn.org/typelab-by-hannahBoom
-* https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Fundamentals
-* https://jarrettfuller.com/Graphic-Design-Readings
-* https://m2.material.io/design/typography/understanding-typography.html
-* https://standardebooks.org/manual/1.8.0
+
+### Articles
+
+
+# Blog Posts
+
+- [Typographic Design Patterns And Best Practices — Smashing Magazine](https://www.smashingmagazine.com/2009/08/typographic-design-survey-best-practices-from-the-best-blogs/#comments-typographic-design-survey-best-practices-from-the-best-blogs)
+- [The Ultimate Guide To Using Colors And Typography In 2024](https://inkbotdesign.com/colors-and-typography/)
+- [Control font sizes, line spacing, and word spacing](https://openclassrooms.com/en/courses/5265446-build-your-first-web-pages-with-html-and-css/5282851-control-font-sizes-line-spacing-and-word-spacing)
+- [The Complete Guide to Typography Design - AND Academy](https://www.andacademy.com/resources/blog/graphic-design/what-is-typography-design/)
+
+# Typography Guidelines for Design Systems
+
+- [Spectrum](https://spectrum.adobe.com/page/typography/)
+- [Apple](https://developer.apple.com/design/human-interface-guidelines/typography)
+- [Codex](https://doc.wikimedia.org/codex/main/style-guide/typography.html)
+- [Fluent 2](https://fluent2.microsoft.design/typography)
+- [Firefox](https://acorn.firefox.com/latest/styles/typography/overview-gkJ3PjFB)
+- [Atlassian](https://atlassian.design/foundations/typography)
+- [Primer](https://primer.style/foundations/typography)
+- [Carbon](https://carbondesignsystem.com/elements/typography/overview/)
+- [Shopify Polaris](https://polaris.shopify.com/design/typography)
+- [A11Y Style Guide](https://a11y-style-guide.com/style-guide/section-general.html#kssref-general-typography)
+- [Design Systems Typography Guide](https://www.designsystems.com/typography-guides/)
