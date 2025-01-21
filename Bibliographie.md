@@ -19,15 +19,12 @@
 
 ### Articles
 
-
-# Blog Posts
-
 - [Typographic Design Patterns And Best Practices — Smashing Magazine](https://www.smashingmagazine.com/2009/08/typographic-design-survey-best-practices-from-the-best-blogs/#comments-typographic-design-survey-best-practices-from-the-best-blogs)
 - [The Ultimate Guide To Using Colors And Typography In 2024](https://inkbotdesign.com/colors-and-typography/)
 - [Control font sizes, line spacing, and word spacing](https://openclassrooms.com/en/courses/5265446-build-your-first-web-pages-with-html-and-css/5282851-control-font-sizes-line-spacing-and-word-spacing)
 - [The Complete Guide to Typography Design - AND Academy](https://www.andacademy.com/resources/blog/graphic-design/what-is-typography-design/)
 
-# Typography Guidelines for Design Systems
+### Guidelines pour design system
 
 - [Spectrum](https://spectrum.adobe.com/page/typography/)
 - [Apple](https://developer.apple.com/design/human-interface-guidelines/typography)
