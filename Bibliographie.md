@@ -1,4 +1,4 @@
-## Typographie design
+## Typographie
 
 ### Livres
 
