@@ -24,7 +24,7 @@
 - [Control font sizes, line spacing, and word spacing](https://openclassrooms.com/en/courses/5265446-build-your-first-web-pages-with-html-and-css/5282851-control-font-sizes-line-spacing-and-word-spacing)
 - [The Complete Guide to Typography Design - AND Academy](https://www.andacademy.com/resources/blog/graphic-design/what-is-typography-design/)
 
-### Guidelines pour design system
+### Design system
 
 - [Spectrum](https://spectrum.adobe.com/page/typography/)
 - [Apple](https://developer.apple.com/design/human-interface-guidelines/typography)
